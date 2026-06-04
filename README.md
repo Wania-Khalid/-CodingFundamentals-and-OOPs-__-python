@@ -1,6 +1,6 @@
 📘 Coding Fundamentals & Object-Oriented Programming in Python
 
- 📌  About This Repository
+ 📌 About This Repository
 
 This repository is designed to help learners build a strong foundation in Python programming, covering both fundamental concepts and Object-Oriented Programming (OOP). The content is organized into separate lab folders, and each topic is implemented using Jupyter Notebooks (.ipynb) for interactive learning and practice.
 
